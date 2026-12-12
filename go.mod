@@ -1,6 +1,6 @@
 module github.com/k3s-io/k3s
 
-go 1.24.4
+go 1.25
 
 replace (
 	github.com/Microsoft/hcsshim => github.com/Microsoft/hcsshim v0.12.9
@@ -112,7 +112,7 @@ require (
 	github.com/k3s-io/api v0.1.2
 	github.com/k3s-io/helm-controller v0.16.13
 	github.com/k3s-io/kine v0.13.17
-	github.com/klauspost/compress v1.18.0
+	github.com/klauspost/compress v1.20.2
 	github.com/libp2p/go-libp2p v0.41.1
 	github.com/minio/minio-go/v7 v7.0.91
 	github.com/moby/sys/userns v0.1.0
